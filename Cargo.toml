@@ -1,0 +1,17 @@
+[package]
+name = "elephant-memory"
+version = "0.1.0"
+edition = "2021"
+description = "A permanent, knowledge-graph-powered memory engine."
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "elephant_memory"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[dependencies]
+
+[[example]]
+name = "main"
+path = "examples/main.rs"

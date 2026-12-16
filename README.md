@@ -18,22 +18,22 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 ### Prerequisites
 
-- C++ compiler (g++, clang, etc.)
-- CMake
+- Rust toolchain (cargo). The repository ships a `rust-toolchain.toml` that selects a working toolchain.
 
 ### Installation
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your_username/elephant-memory-cpp.git
-    cd elephant-memory-cpp
+    git clone https://github.com/paulobunga/elephant_memory.git
+    cd elephant_memory
     ```
 2.  **Build the project:**
     ```bash
-    mkdir build
-    cd build
-    cmake ..
-    make
+    cargo build
+    ```
+3.  **Run the example:**
+    ```bash
+    cargo run --example main
     ```
 
 ## Usage
